@@ -1,0 +1,6 @@
+{
+  "name": "SRM Full Stack Challenge",
+  "description": "A hierarchical data processing application that parses node relationships, detects cycles, and visualizes tree structures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
